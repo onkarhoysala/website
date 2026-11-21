@@ -1,56 +1,13 @@
-<!DOCTYPE html>
-<!--
-
-  _   _      _ _         __        __         _     _   _
- | | | | ___| | | ___   \ \      / /__  _ __| | __| | | |
- | |_| |/ _ \ | |/ _ \   \ \ /\ / / _ \| '__| |/ _` | | |
- |  _  |  __/ | | (_) |   \ V  V / (_) | |  | | (_| | |_|
- |_| |_|\___|_|_|\___/     \_/\_/ \___/|_|  |_|\__,_| (_)
-
-  Hi there, fellow source-code reader. — Onkar
-
--->
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Onkar Hoysala — Beyond Work</title>
-  <meta name="description" content="Beyond the day job — photography, travel, tennis, and books. A look at what Onkar Hoysala, Head of Engineering at Flash.co, gets up to outside of work.">
-  <meta name="keywords" content="Onkar Hoysala, Flash.co, Flash AI, Livspace, VideoKen, Fields of View, photography, reading, tennis, travel">
-  <link rel="canonical" href="https://onkarhoysala.com/beyond-work/">
-  <!-- Open Graph -->
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Onkar Hoysala — Beyond Work">
-  <meta property="og:description" content="Photography, travel, tennis, and books. What Onkar Hoysala gets up to outside of work.">
-  <meta property="og:url" content="https://onkarhoysala.com/beyond-work/">
-  <meta property="og:image" content="https://onkarhoysala.com/photos/photo_25.jpg">
-  <meta property="og:site_name" content="Onkar Hoysala">
-  <!-- Twitter/X -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Onkar Hoysala — Beyond Work">
-  <meta name="twitter:description" content="Photography, travel, tennis, and books. What Onkar Hoysala gets up to outside of work.">
-  <meta name="twitter:image" content="https://onkarhoysala.com/photos/photo_25.jpg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/jpeg" href="../favicon.jpg">
-  <link rel="stylesheet" href="../style.css">
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
-</head>
-<body>
-
-  <!-- NAV -->
-  <nav>
-    <div class="nav-inner">
-    <a href="../" class="logo">OH</a>
-    <ul class="nav-links">
-      <li><a href="../">Home</a></li>
-      <li><a href="../work/">What I Build</a></li>
-      <li><a href="../beyond-work/" class="active">Beyond Work</a></li>
-      <li><a href="../#connect">Connect</a></li>
-    </ul>
-    </div>
-  </nav>
+---
+title: Beyond Work
+description: "Beyond the day job — photography, travel, tennis, and books. A look at what Onkar Hoysala, Head of Engineering at Flash.co, gets up to outside of work."
+social_description: "Photography, travel, tennis, and books. What Onkar Hoysala gets up to outside of work."
+keywords: "Onkar Hoysala, Flash.co, Flash AI, Livspace, VideoKen, Fields of View, photography, reading, tennis, travel"
+og_type: website
+viewport_fit: true
+extra_css:
+  - https://unpkg.com/leaflet@1.9.4/dist/leaflet.css
+---
 
   <!-- PAGE HEADER -->
   <div class="container">
@@ -223,19 +180,8 @@ Avid reader - even if I may say so myself. Pride of our home is the library.</p>
   <div id="book-panel-backdrop" class="book-panel-backdrop"></div>
 
   <div class="container">
-    <footer>
-      <p>&copy; Onkar Hoysala 2026</p>
-    </footer>
-  </div>
+{% include footer.html %}  </div>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="https://unpkg.com/leaflet.geodesic@2.7.1/dist/leaflet.geodesic.umd.min.js"></script>
   <script src="beyond.js" defer></script>
-
-  <!-- Cloudflare Web Analytics -->
-  <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d4615c8a4a3747ed81f01f99b2939323"}'></script>
-  <!-- End Cloudflare Web Analytics -->
-
-
-</body>
-</html>

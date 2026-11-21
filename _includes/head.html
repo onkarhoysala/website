@@ -1,0 +1,31 @@
+{%- assign full_title = site.title | append: " — " | append: page.title -%}
+{%- assign canonical = site.url | append: page.url -%}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0{% if page.viewport_fit %}, viewport-fit=cover{% endif %}">
+  <title>{{ full_title }}</title>
+  <meta name="description" content="{{ page.description }}">
+  <meta name="keywords" content="{{ page.keywords }}">
+  <link rel="canonical" href="{{ canonical }}">
+  <!-- Open Graph -->
+  <meta property="og:type" content="{{ page.og_type | default: 'website' }}">
+  <meta property="og:title" content="{{ full_title }}">
+  <meta property="og:description" content="{{ page.social_description }}">
+  <meta property="og:url" content="{{ canonical }}">
+  <meta property="og:image" content="{{ site.og_image }}">
+  <meta property="og:site_name" content="{{ site.title }}">
+  <!-- Twitter/X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ full_title }}">
+  <meta name="twitter:description" content="{{ page.social_description }}">
+  <meta name="twitter:image" content="{{ site.og_image }}">
+{%- if page.person_schema %}
+{% include person-schema.html %}
+{%- endif %}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/jpeg" href="{{ '/favicon.jpg' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
+{%- for href in page.extra_css %}
+  <link rel="stylesheet" href="{{ href }}"/>
+{%- endfor %}

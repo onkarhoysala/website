@@ -1,83 +1,11 @@
-<!DOCTYPE html>
-<!--
-
-  _   _      _ _         __        __         _     _   _
- | | | | ___| | | ___   \ \      / /__  _ __| | __| | | |
- | |_| |/ _ \ | |/ _ \   \ \ /\ / / _ \| '__| |/ _` | | |
- |  _  |  __/ | | (_) |   \ V  V / (_) | |  | | (_| | |_|
- |_| |_|\___|_|_|\___/     \_/\_/ \___/|_|  |_|\__,_| (_)
-
-  Hi there, fellow source-code reader. — Onkar
-
--->
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Onkar Hoysala — Home</title>
-  <meta name="description" content="Onkar Hoysala is Head of Engineering at Flash.co, building AI-powered commerce, and based in Bangalore. Outside of work: photography, tennis, travel, and reading.">
-  <meta name="keywords" content="Onkar Hoysala, Flash.co, Flash AI, Livspace, VideoKen, Fields of View, engineering leader, Head of Engineering, Bangalore, photography, tennis, reading">
-  <link rel="canonical" href="https://onkarhoysala.com/">
-  <!-- Open Graph -->
-  <meta property="og:type" content="profile">
-  <meta property="og:title" content="Onkar Hoysala — Home">
-  <meta property="og:description" content="Head of Engineering at Flash.co, building AI-powered commerce. Outside of work: photography, tennis, travel, and reading.">
-  <meta property="og:url" content="https://onkarhoysala.com/">
-  <meta property="og:image" content="https://onkarhoysala.com/photos/photo_25.jpg">
-  <meta property="og:site_name" content="Onkar Hoysala">
-  <!-- Twitter/X -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Onkar Hoysala — Home">
-  <meta name="twitter:description" content="Head of Engineering at Flash.co, building AI-powered commerce. Outside of work: photography, tennis, travel, and reading.">
-  <meta name="twitter:image" content="https://onkarhoysala.com/photos/photo_25.jpg">
-  <!-- Structured data for search engines and AI assistants -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Onkar Hoysala",
-    "url": "https://onkarhoysala.com/",
-    "image": "https://onkarhoysala.com/photos/photo_25.jpg",
-    "jobTitle": "Head of Engineering",
-    "email": "mailto:mail@onkarhoysala.com",
-    "worksFor": {
-      "@type": "Organization",
-      "name": "Flash.co",
-      "url": "https://flash.co"
-    },
-    "alumniOf": [
-      { "@type": "CollegeOrUniversity", "name": "IIIT-Bangalore" },
-      { "@type": "CollegeOrUniversity", "name": "Visvesvaraya Technological University" }
-    ],
-    "sameAs": [
-      "https://www.linkedin.com/in/onkarhoysala/",
-      "https://www.instagram.com/onkarhoysala/",
-      "https://www.flickr.com/photos/ohoysala/",
-      "https://500px.com/p/onkarhoysala"
-    ],
-    "knowsAbout": ["Engineering Leadership", "AI Agents", "Software Architecture", "Team Building", "Photography", "Tennis"]
-  }
-  </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/jpeg" href="favicon.jpg">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-
-  <!-- NAV -->
-  <nav>
-    <div class="nav-inner">
-    <a href="." class="logo">OH</a>
-    <ul class="nav-links">
-      <li><a href="." class="active">Home</a></li>
-      <li><a href="work/">What I Build</a></li>
-      <li><a href="beyond-work/">Beyond Work</a></li>
-      <li><a href="#connect">Connect</a></li>
-    </ul>
-    </div>
-  </nav>
+---
+title: Home
+description: "Onkar Hoysala is Head of Engineering at Flash.co, building AI-powered commerce, and based in Bangalore. Outside of work: photography, tennis, travel, and reading."
+social_description: "Head of Engineering at Flash.co, building AI-powered commerce. Outside of work: photography, tennis, travel, and reading."
+keywords: "Onkar Hoysala, Flash.co, Flash AI, Livspace, VideoKen, Fields of View, engineering leader, Head of Engineering, Bangalore, photography, tennis, reading"
+og_type: profile
+person_schema: true
+---
 
   <!-- MASTHEAD -->
   <header class="masthead">
@@ -144,36 +72,8 @@
       </div>
     </section>
 
-    <!-- FOOTER -->
-    <footer>
-      <p>&copy; Onkar Hoysala 2026</p>
-    </footer>
-
+{% include footer.html %}
   </div>
 
   <script>
-    // Scroll reveal with staggered children
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-        }
-      });
-    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-
-    // Whatever is on screen at load shows immediately; only content scrolled into view animates.
-    document.documentElement.classList.add('no-reveal-anim');
-    document.querySelectorAll('.reveal, section, footer').forEach(el => {
-      if (el.getBoundingClientRect().top < innerHeight) el.classList.add('visible');
-      else observer.observe(el);
-    });
-    requestAnimationFrame(() => requestAnimationFrame(() => document.documentElement.classList.remove('no-reveal-anim')));
-  </script>
-
-  <!-- Cloudflare Web Analytics -->
-  <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d4615c8a4a3747ed81f01f99b2939323"}'></script>
-  <!-- End Cloudflare Web Analytics -->
-
-
-</body>
-</html>
+{% include reveal.html %}  </script>

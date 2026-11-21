@@ -1,58 +1,11 @@
-<!DOCTYPE html>
-<!--
-
-  _   _      _ _         __        __         _     _   _
- | | | | ___| | | ___   \ \      / /__  _ __| | __| | | |
- | |_| |/ _ \ | |/ _ \   \ \ /\ / / _ \| '__| |/ _` | | |
- |  _  |  __/ | | (_) |   \ V  V / (_) | |  | | (_| | |_|
- |_| |_|\___|_|_|\___/     \_/\_/ \___/|_|  |_|\__,_| (_)
-
-  Hi there, fellow source-code reader. — Onkar
-
--->
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Onkar Hoysala — What I Build</title>
-  <meta name="description" content="Onkar Hoysala's work history. Head of Engineering at Flash.co, building AI-powered commerce at ~1.3M MAU. Previously Director of Engineering at Livspace, Lead Engineer at VideoKen, and co-founder of Fields of View. ~16 years in consumer tech and SaaS.">
-  <meta name="keywords" content="Onkar Hoysala, Flash.co, Flash AI, Flash co engineering, Livspace engineering, VideoKen, Fields of View, AI engineering, engineering leader, Head of Engineering, Bangalore">
-  <link rel="canonical" href="https://onkarhoysala.com/work/">
-  <!-- Open Graph -->
-  <meta property="og:type" content="profile">
-  <meta property="og:title" content="Onkar Hoysala — What I Build">
-  <meta property="og:description" content="Engineering leader at Flash.co building AI-powered commerce. Scaled the product to ~1.3M MAU and built the agent platform behind it. Previously Livspace, VideoKen, and Fields of View.">
-  <meta property="og:url" content="https://onkarhoysala.com/work/">
-  <meta property="og:image" content="https://onkarhoysala.com/photos/photo_25.jpg">
-  <meta property="og:site_name" content="Onkar Hoysala">
-  <!-- Twitter/X -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Onkar Hoysala — What I Build">
-  <meta name="twitter:description" content="Engineering leader at Flash.co building AI-powered commerce. Scaled the product to ~1.3M MAU and built the agent platform behind it. Previously Livspace, VideoKen, and Fields of View.">
-  <meta name="twitter:image" content="https://onkarhoysala.com/photos/photo_25.jpg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/jpeg" href="../favicon.jpg">
-  <link rel="stylesheet" href="../style.css">
-</head>
-<body>
-  <script>
-    document.body.dataset.perspective = localStorage.getItem('perspective') === 'builder' ? 'builder' : 'leader';
-  </script>
-
-  <!-- NAV -->
-  <nav>
-    <div class="nav-inner">
-    <a href="../" class="logo">OH</a>
-    <ul class="nav-links">
-      <li><a href="../">Home</a></li>
-      <li><a href="../work/" class="active">What I Build</a></li>
-      <li><a href="../beyond-work/">Beyond Work</a></li>
-      <li><a href="../#connect">Connect</a></li>
-    </ul>
-    </div>
-  </nav>
+---
+title: What I Build
+description: "Onkar Hoysala's work history. Head of Engineering at Flash.co, building AI-powered commerce at ~1.3M MAU. Previously Director of Engineering at Livspace, Lead Engineer at VideoKen, and co-founder of Fields of View. ~16 years in consumer tech and SaaS."
+social_description: "Engineering leader at Flash.co building AI-powered commerce. Scaled the product to ~1.3M MAU and built the agent platform behind it. Previously Livspace, VideoKen, and Fields of View."
+keywords: "Onkar Hoysala, Flash.co, Flash AI, Flash co engineering, Livspace engineering, VideoKen, Fields of View, AI engineering, engineering leader, Head of Engineering, Bangalore"
+og_type: profile
+perspective: true
+---
 
   <!-- PAGE HEADER -->
   <div class="container">
@@ -257,31 +210,11 @@
       </div>
     </section>
 
-    <!-- FOOTER -->
-    <footer>
-      <p>&copy; Onkar Hoysala 2026</p>
-    </footer>
-
+{% include footer.html %}
   </div>
 
   <script>
-    // Scroll reveal with staggered children
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-        }
-      });
-    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-
-    // Whatever is on screen at load shows immediately; only content scrolled into view animates.
-    document.documentElement.classList.add('no-reveal-anim');
-    document.querySelectorAll('.reveal, section, footer').forEach(el => {
-      if (el.getBoundingClientRect().top < innerHeight) el.classList.add('visible');
-      else observer.observe(el);
-    });
-    requestAnimationFrame(() => requestAnimationFrame(() => document.documentElement.classList.remove('no-reveal-anim')));
-
+{% include reveal.html %}
     // Accordion toggles (Now / Before detail panels)
     document.querySelectorAll('.accordion-toggle').forEach(btn => {
       btn.addEventListener('click', () => {
@@ -308,11 +241,3 @@
       });
     });
   </script>
-
-  <!-- Cloudflare Web Analytics -->
-  <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d4615c8a4a3747ed81f01f99b2939323"}'></script>
-  <!-- End Cloudflare Web Analytics -->
-
-
-</body>
-</html>

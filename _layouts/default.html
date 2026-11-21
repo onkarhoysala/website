@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<!--
+
+  _   _      _ _         __        __         _     _   _
+ | | | | ___| | | ___   \ \      / /__  _ __| | __| | | |
+ | |_| |/ _ \ | |/ _ \   \ \ /\ / / _ \| '__| |/ _` | | |
+ |  _  |  __/ | | (_) |   \ V  V / (_) | |  | | (_| | |_|
+ |_| |_|\___|_|_|\___/     \_/\_/ \___/|_|  |_|\__,_| (_)
+
+  Hi there, fellow source-code reader. — Onkar
+
+-->
+<html lang="en">
+<head>
+{% include head.html %}
+</head>
+<body>
+{%- if page.perspective %}
+{% include perspective-init.html %}{% endif %}
+
+{% include nav.html %}
+
+{{ content }}
+
+  <!-- Cloudflare Web Analytics -->
+  <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d4615c8a4a3747ed81f01f99b2939323"}'></script>
+  <!-- End Cloudflare Web Analytics -->
+
+</body>
+</html>
