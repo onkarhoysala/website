@@ -18,3 +18,7 @@ exclude:
   - vendor
   - .idea
   - .claude
+plugins:
+  - jekyll-feed
+feed:
+  path: feed.xml

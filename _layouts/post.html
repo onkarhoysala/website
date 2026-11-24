@@ -1,0 +1,24 @@
+---
+layout: default
+---
+
+  <div class="container">
+    <article class="post">
+      <header class="post-header">
+        <p class="section-label"><a href="{{ '/blog/' | relative_url }}">Blog</a></p>
+        <h1>{{ page.title }}</h1>
+        <p class="post-meta">Onkar Hoysala &middot; <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%-d %B %Y' }}</time></p>
+      </header>
+{%- if page.banner %}
+      <img class="post-banner" src="{{ page.banner | relative_url }}" alt="{{ page.banner_alt }}">
+{%- endif %}
+      <div class="post-body">
+{{ content }}
+      </div>
+    </article>
+
+{% include footer.html %}
+  </div>
+
+  <script>
+{% include reveal.html %}  </script>

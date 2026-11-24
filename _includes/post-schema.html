@@ -1,0 +1,22 @@
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": {{ page.title | jsonify }},
+    "description": {{ page.description | jsonify }},
+    "image": {{ og_image | jsonify }},
+    "datePublished": "{{ page.date | date_to_xmlschema }}",
+    "dateModified": "{{ page.last_modified_at | default: page.date | date_to_xmlschema }}",
+    "mainEntityOfPage": {{ canonical | jsonify }},
+    "url": {{ canonical | jsonify }},
+    "author": {
+      "@type": "Person",
+      "name": "Onkar Hoysala",
+      "url": "https://onkarhoysala.com/",
+      "jobTitle": "Head of Engineering",
+      "worksFor": { "@type": "Organization", "name": "Flash.co", "url": "https://flash.co" },
+      "sameAs": ["https://www.linkedin.com/in/onkarhoysala/"]
+    },
+    "publisher": { "@type": "Person", "name": "Onkar Hoysala", "url": "https://onkarhoysala.com/" }
+  }
+  </script>

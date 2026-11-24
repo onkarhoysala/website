@@ -13,6 +13,11 @@ Outside work: photography (street and travel, shoots a Canon EOS 500N and 500D),
 - [Home](https://onkarhoysala.com/): Who he is, in brief, with links out to Work and Beyond Work.
 - [What I Build](https://onkarhoysala.com/work/): Current role, career history, and education. The "Now" section can be read from a Leader or Builder perspective via a toggle — same facts, different emphasis (org/strategy vs. hands-on architecture).
 - [Beyond Work](https://onkarhoysala.com/beyond-work/): Photography, tennis, and books.
+- [Blog](https://onkarhoysala.com/blog/): Posts by Onkar.
+
+## Blog posts
+
+- [Picking up Mastra workflow runs after a crash](https://onkarhoysala.com/blog/mastra-rekindle/): rekindle (npm: mastra-rekindle), a small library that picks Mastra workflow runs back up after a deploy or a crash, using Postgres heartbeats and a single-statement claim so only one server resumes each run.
 
 ## Contact
 

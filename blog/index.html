@@ -1,0 +1,36 @@
+---
+title: Blog
+description: "Blog posts by Onkar Hoysala."
+social_description: "Blog posts by Onkar Hoysala."
+keywords: "Onkar Hoysala, blog, engineering, software, Mastra"
+---
+
+  <div class="container">
+    <div class="page-header">
+      <h1><span class="line"><span class="line-inner">Blog</span></span></h1>
+    </div>
+
+    <section class="reveal">
+      <ul class="post-list">
+{%- for post in site.posts %}
+        <li>
+          <a href="{{ post.url | relative_url }}" class="post-list-item">
+{%- if post.banner %}
+            <img class="post-list-thumb" src="{{ post.banner | relative_url }}" alt="{{ post.banner_alt }}">
+{%- endif %}
+            <div class="post-list-text">
+            <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%-d %b %Y' }}</time>
+            <h2>{{ post.title }}</h2>
+            <p>{{ post.social_description }}</p>
+            </div>
+          </a>
+        </li>
+{%- endfor %}
+      </ul>
+    </section>
+
+{% include footer.html %}
+  </div>
+
+  <script>
+{% include reveal.html %}  </script>
